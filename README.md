@@ -63,6 +63,8 @@ Free exploration provides working modules. Seven combinational blocks can be edi
 
 ## Verify
 
+[Explore the RV32I test suite](tests/rv32i) and the [expected final registers and memory](tests/rv32i/results.md) for all 64 assembly programs. The engine and browser tests also verify the signals in each of the nine waves.
+
 ```sh
 npm test
 npm run build

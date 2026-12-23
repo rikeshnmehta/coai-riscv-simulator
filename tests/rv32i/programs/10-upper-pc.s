@@ -1,0 +1,7 @@
+lui t0, 0xfffff
+lui t1, 0x80000
+lui t2, 0x12345
+auipc a0, 0
+auipc a1, 0xfffff
+auipc a2, 0x80000
+auipc a3, 0x12345
